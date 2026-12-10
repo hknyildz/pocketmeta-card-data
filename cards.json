@@ -5060,7 +5060,7 @@
   ],
   "packPoints": 70,
   "tradeCost": 0,
-  "artist": "Nisata Niso",
+  "artist": "Nisota Niso",
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/121.webp",
   "canonicalId": "a1-121",
   "printIds": [
@@ -171126,7 +171126,8 @@
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/001.webp",
   "canonicalId": "c1-001",
   "printIds": [
-   "c1-001"
+   "c1-001",
+   "sp1-001"
   ]
  },
  {
@@ -171738,7 +171739,8 @@
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/016.webp",
   "canonicalId": "c1-016",
   "printIds": [
-   "c1-016"
+   "c1-016",
+   "sp1-002"
   ]
  },
  {
@@ -172277,7 +172279,8 @@
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/029.webp",
   "canonicalId": "c1-029",
   "printIds": [
-   "c1-029"
+   "c1-029",
+   "sp1-003"
   ]
  },
  {
@@ -172724,7 +172727,8 @@
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/040.webp",
   "canonicalId": "c1-040",
   "printIds": [
-   "c1-040"
+   "c1-040",
+   "sp1-018"
   ]
  },
  {
@@ -180892,7 +180896,7 @@
   "subtype": "Colorless",
   "stage": "Basic",
   "evolvesFrom": null,
-  "hp": 60,
+  "hp": 50,
   "retreat": 1,
   "weakness": "Fighting",
   "ability": null,
@@ -184554,7 +184558,7 @@
   ],
   "packPoints": null,
   "tradeCost": null,
-  "artist": "Asako Ito",
+  "artist": "Kagemaru Himeno",
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/108.webp",
   "canonicalId": "a4a-043",
   "printIds": [
@@ -189810,6 +189814,1216 @@
    "c1-162",
    "c1-180",
    "c1-211"
+  ]
+ },
+ {
+  "id": "sp1-001",
+  "set": "SP1",
+  "number": 1,
+  "name": "Bulbasaur",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Leech Seed",
+    "cost": "GC",
+    "damage": "30",
+    "effect": "Heal 10 damage from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/001.webp",
+  "canonicalId": "c1-001",
+  "printIds": [
+   "sp1-001",
+   "c1-001"
+  ]
+ },
+ {
+  "id": "sp1-002",
+  "set": "SP1",
+  "number": 2,
+  "name": "Charmander",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Ember",
+    "cost": "RC",
+    "damage": "50",
+    "effect": "Discard a [R] Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/002.webp",
+  "canonicalId": "c1-016",
+  "printIds": [
+   "sp1-002",
+   "c1-016"
+  ]
+ },
+ {
+  "id": "sp1-003",
+  "set": "SP1",
+  "number": 3,
+  "name": "Squirtle",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bubble",
+    "cost": "W",
+    "damage": "10",
+    "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/003.webp",
+  "canonicalId": "c1-029",
+  "printIds": [
+   "sp1-003",
+   "c1-029"
+  ]
+ },
+ {
+  "id": "sp1-004",
+  "set": "SP1",
+  "number": 4,
+  "name": "Chikorita",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Razor Leaf",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/004.webp",
+  "canonicalId": "sp1-004",
+  "printIds": [
+   "sp1-004"
+  ]
+ },
+ {
+  "id": "sp1-005",
+  "set": "SP1",
+  "number": 5,
+  "name": "Cyndaquil",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Tackle",
+    "cost": "R",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/005.webp",
+  "canonicalId": "sp1-005",
+  "printIds": [
+   "sp1-005"
+  ]
+ },
+ {
+  "id": "sp1-006",
+  "set": "SP1",
+  "number": 6,
+  "name": "Totodile",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bite",
+    "cost": "WWC",
+    "damage": "60",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/006.webp",
+  "canonicalId": "sp1-006",
+  "printIds": [
+   "sp1-006"
+  ]
+ },
+ {
+  "id": "sp1-007",
+  "set": "SP1",
+  "number": 7,
+  "name": "Treecko",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Pound",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/007.webp",
+  "canonicalId": "sp1-007",
+  "printIds": [
+   "sp1-007"
+  ]
+ },
+ {
+  "id": "sp1-008",
+  "set": "SP1",
+  "number": 8,
+  "name": "Torchic",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Peck",
+    "cost": "RC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/008.webp",
+  "canonicalId": "sp1-008",
+  "printIds": [
+   "sp1-008"
+  ]
+ },
+ {
+  "id": "sp1-009",
+  "set": "SP1",
+  "number": 9,
+  "name": "Mudkip",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Mud-Slap",
+    "cost": "WC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/009.webp",
+  "canonicalId": "sp1-009",
+  "printIds": [
+   "sp1-009"
+  ]
+ },
+ {
+  "id": "sp1-010",
+  "set": "SP1",
+  "number": 10,
+  "name": "Turtwig",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Razor Leaf",
+    "cost": "GGC",
+    "damage": "60",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/010.webp",
+  "canonicalId": "sp1-010",
+  "printIds": [
+   "sp1-010"
+  ]
+ },
+ {
+  "id": "sp1-011",
+  "set": "SP1",
+  "number": 11,
+  "name": "Chimchar",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Fury Swipes",
+    "cost": "R",
+    "damage": "10",
+    "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/011.webp",
+  "canonicalId": "sp1-011",
+  "printIds": [
+   "sp1-011"
+  ]
+ },
+ {
+  "id": "sp1-012",
+  "set": "SP1",
+  "number": 12,
+  "name": "Piplup",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Peck",
+    "cost": "W",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/012.webp",
+  "canonicalId": "sp1-012",
+  "printIds": [
+   "sp1-012"
+  ]
+ },
+ {
+  "id": "sp1-013",
+  "set": "SP1",
+  "number": 13,
+  "name": "Snivy",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Vine Whip",
+    "cost": "G",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/013.webp",
+  "canonicalId": "sp1-013",
+  "printIds": [
+   "sp1-013"
+  ]
+ },
+ {
+  "id": "sp1-014",
+  "set": "SP1",
+  "number": 14,
+  "name": "Tepig",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Ember",
+    "cost": "R",
+    "damage": "30",
+    "effect": "Discard a [R] Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/014.webp",
+  "canonicalId": "sp1-014",
+  "printIds": [
+   "sp1-014"
+  ]
+ },
+ {
+  "id": "sp1-015",
+  "set": "SP1",
+  "number": 15,
+  "name": "Oshawott",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Razor Shell",
+    "cost": "WC",
+    "damage": "20",
+    "effect": "Flip a coin. If heads, this attack does 30 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/015.webp",
+  "canonicalId": "sp1-015",
+  "printIds": [
+   "sp1-015"
+  ]
+ },
+ {
+  "id": "sp1-016",
+  "set": "SP1",
+  "number": 16,
+  "name": "Chespin",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Pin Missile",
+    "cost": "GC",
+    "damage": "20",
+    "effect": "Flip 4 coins. This attack does 20 damage for each heads."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/016.webp",
+  "canonicalId": "sp1-016",
+  "printIds": [
+   "sp1-016"
+  ]
+ },
+ {
+  "id": "sp1-017",
+  "set": "SP1",
+  "number": 17,
+  "name": "Fennekin",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scratch",
+    "cost": "R",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/017.webp",
+  "canonicalId": "sp1-017",
+  "printIds": [
+   "sp1-017"
+  ]
+ },
+ {
+  "id": "sp1-018",
+  "set": "SP1",
+  "number": 18,
+  "name": "Froakie",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Pound",
+    "cost": "W",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/018.webp",
+  "canonicalId": "c1-040",
+  "printIds": [
+   "sp1-018",
+   "c1-040"
+  ]
+ },
+ {
+  "id": "sp1-019",
+  "set": "SP1",
+  "number": 19,
+  "name": "Rowlet",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Tackle",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/019.webp",
+  "canonicalId": "sp1-019",
+  "printIds": [
+   "sp1-019"
+  ]
+ },
+ {
+  "id": "sp1-020",
+  "set": "SP1",
+  "number": 20,
+  "name": "Litten",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Fire Fang",
+    "cost": "RRC",
+    "damage": "40",
+    "effect": "Your opponent's Active Pokémon is now Burned."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/020.webp",
+  "canonicalId": "sp1-020",
+  "printIds": [
+   "sp1-020"
+  ]
+ },
+ {
+  "id": "sp1-021",
+  "set": "SP1",
+  "number": 21,
+  "name": "Popplio",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Disarming Voice",
+    "cost": "WC",
+    "damage": "30",
+    "effect": "Your opponent's Active Pokémon is now Confused."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/021.webp",
+  "canonicalId": "sp1-021",
+  "printIds": [
+   "sp1-021"
+  ]
+ },
+ {
+  "id": "sp1-022",
+  "set": "SP1",
+  "number": 22,
+  "name": "Grookey",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Branch Poke",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/022.webp",
+  "canonicalId": "sp1-022",
+  "printIds": [
+   "sp1-022"
+  ]
+ },
+ {
+  "id": "sp1-023",
+  "set": "SP1",
+  "number": 23,
+  "name": "Scorbunny",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Double Kick",
+    "cost": "RC",
+    "damage": "40",
+    "effect": "Flip 2 coins. This attack does 40 damage for each heads."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/023.webp",
+  "canonicalId": "sp1-023",
+  "printIds": [
+   "sp1-023"
+  ]
+ },
+ {
+  "id": "sp1-024",
+  "set": "SP1",
+  "number": 24,
+  "name": "Sobble",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Water Gun",
+    "cost": "WC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/024.webp",
+  "canonicalId": "sp1-024",
+  "printIds": [
+   "sp1-024"
+  ]
+ },
+ {
+  "id": "sp1-025",
+  "set": "SP1",
+  "number": 25,
+  "name": "Sprigatito",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Leafage",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/025.webp",
+  "canonicalId": "sp1-025",
+  "printIds": [
+   "sp1-025"
+  ]
+ },
+ {
+  "id": "sp1-026",
+  "set": "SP1",
+  "number": 26,
+  "name": "Fuecoco",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Flamethrower",
+    "cost": "RC",
+    "damage": "50",
+    "effect": "Discard a [R] Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/026.webp",
+  "canonicalId": "sp1-026",
+  "printIds": [
+   "sp1-026"
+  ]
+ },
+ {
+  "id": "sp1-027",
+  "set": "SP1",
+  "number": 27,
+  "name": "Quaxly",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Wing Attack",
+    "cost": "WC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": 4000,
+  "artist": "Saboteri",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/027.webp",
+  "canonicalId": "sp1-027",
+  "printIds": [
+   "sp1-027"
+  ]
+ },
+ {
+  "id": "sp1-028",
+  "set": "SP1",
+  "number": 28,
+  "name": "Mew",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Psychic",
+    "cost": "PC",
+    "damage": "30",
+    "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "???",
+  "rarityCode": null,
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "YOSHIROTTEN",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/028.webp",
+  "canonicalId": "sp1-028",
+  "printIds": [
+   "sp1-028",
+   "sp1-029",
+   "sp1-030"
+  ]
+ },
+ {
+  "id": "sp1-029",
+  "set": "SP1",
+  "number": 29,
+  "name": "Mew",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Psychic",
+    "cost": "PC",
+    "damage": "30",
+    "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "???",
+  "rarityCode": null,
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "YOSHIROTTEN",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/029.webp",
+  "canonicalId": "sp1-029",
+  "printIds": [
+   "sp1-029",
+   "sp1-028",
+   "sp1-030"
+  ]
+ },
+ {
+  "id": "sp1-030",
+  "set": "SP1",
+  "number": 30,
+  "name": "Mew",
+  "setName": "First Partners",
+  "releaseDate": "2026-10-29",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Psychic",
+    "cost": "PC",
+    "damage": "30",
+    "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "???",
+  "rarityCode": null,
+  "packs": [
+   "First Partners"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "YOSHIROTTEN",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/030.webp",
+  "canonicalId": "sp1-030",
+  "printIds": [
+   "sp1-030",
+   "sp1-028",
+   "sp1-029"
   ]
  }
 ]
