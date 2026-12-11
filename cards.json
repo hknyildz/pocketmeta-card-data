@@ -139630,7 +139630,7 @@
     "name": "Bursting Tail",
     "cost": "RR",
     "damage": "70",
-    "effect": "Discard Fire[R] Energy from this Pokémon. Your opponent's Active Pokémon is now Burned."
+    "effect": "Discard a [R] Energy from this Pokémon. Your opponent's Active Pokémon is now Burned."
    }
   ],
   "text": null,
