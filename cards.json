@@ -140268,7 +140268,8 @@
    "b4-037",
    "b4-183",
    "b4-197",
-   "b4b-068"
+   "b4b-068",
+   "c2-128"
   ]
  },
  {
@@ -141008,7 +141009,8 @@
    "b4-055",
    "b4-184",
    "b4-202",
-   "b4b-093"
+   "b4b-093",
+   "c2-129"
   ]
  },
  {
@@ -146226,7 +146228,8 @@
    "b4-183",
    "b4-037",
    "b4-197",
-   "b4b-068"
+   "b4b-068",
+   "c2-128"
   ]
  },
  {
@@ -146269,7 +146272,8 @@
    "b4-184",
    "b4-055",
    "b4-202",
-   "b4b-093"
+   "b4b-093",
+   "c2-129"
   ]
  },
  {
@@ -146805,7 +146809,8 @@
    "b4-197",
    "b4-037",
    "b4-183",
-   "b4b-068"
+   "b4b-068",
+   "c2-128"
   ]
  },
  {
@@ -147027,7 +147032,8 @@
    "b4-202",
    "b4-055",
    "b4-184",
-   "b4b-093"
+   "b4b-093",
+   "c2-129"
   ]
  },
  {
@@ -155913,7 +155919,8 @@
    "b4b-068",
    "b4-037",
    "b4-183",
-   "b4-197"
+   "b4-197",
+   "c2-128"
   ]
  },
  {
@@ -157014,7 +157021,8 @@
    "b4b-093",
    "b4-055",
    "b4-184",
-   "b4-202"
+   "b4-202",
+   "c2-129"
   ]
  },
  {
@@ -171294,7 +171302,8 @@
   "printIds": [
    "c1-005",
    "c1-153",
-   "c1-171"
+   "c1-171",
+   "c2-127"
   ]
  },
  {
@@ -177302,7 +177311,8 @@
   "printIds": [
    "c1-153",
    "c1-005",
-   "c1-171"
+   "c1-171",
+   "c2-127"
   ]
  },
  {
@@ -178045,7 +178055,8 @@
   "printIds": [
    "c1-171",
    "c1-005",
-   "c1-153"
+   "c1-153",
+   "c2-127"
   ]
  },
  {
@@ -180063,6 +180074,5380 @@
    "c1-101",
    "c1-163",
    "c1-181"
+  ]
+ },
+ {
+  "id": "c2-001",
+  "set": "C2",
+  "number": 1,
+  "name": "Oddish",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Stampede",
+    "cost": "G",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Midori Harada",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/001.webp",
+  "canonicalId": "c2-001",
+  "printIds": [
+   "c2-001"
+  ]
+ },
+ {
+  "id": "c2-002",
+  "set": "C2",
+  "number": 2,
+  "name": "Gloom",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Oddish",
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Slap",
+    "cost": "G",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Haru Akasaka",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/002.webp",
+  "canonicalId": "c2-002",
+  "printIds": [
+   "c2-002"
+  ]
+ },
+ {
+  "id": "c2-003",
+  "set": "C2",
+  "number": 3,
+  "name": "Bellossom",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 2",
+  "evolvesFrom": "Gloom",
+  "hp": 130,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Petal Blizzard",
+    "cost": "GG",
+    "damage": null,
+    "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Kouki Saitou",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/003.webp",
+  "canonicalId": "c2-003",
+  "printIds": [
+   "c2-003",
+   "c2-089"
+  ]
+ },
+ {
+  "id": "c2-004",
+  "set": "C2",
+  "number": 4,
+  "name": "Venonat",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Beam",
+    "cost": "CC",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kagemaru Himeno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/004.webp",
+  "canonicalId": "c2-004",
+  "printIds": [
+   "c2-004",
+   "c2-117"
+  ]
+ },
+ {
+  "id": "c2-005",
+  "set": "C2",
+  "number": 5,
+  "name": "Venomoth",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Venonat",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": {
+   "name": "Stinging Scales",
+   "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it."
+  },
+  "attacks": [
+   {
+    "name": "Flap",
+    "cost": "CC",
+    "damage": "50",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Kagemaru Himeno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/005.webp",
+  "canonicalId": "c2-005",
+  "printIds": [
+   "c2-005",
+   "c2-118"
+  ]
+ },
+ {
+  "id": "c2-006",
+  "set": "C2",
+  "number": 6,
+  "name": "Shuckle",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Double Whip",
+    "cost": "G",
+    "damage": "30",
+    "effect": "Flip 2 coins. This attack does 30 damage for each heads."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kurata So",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/006.webp",
+  "canonicalId": "c2-006",
+  "printIds": [
+   "c2-006"
+  ]
+ },
+ {
+  "id": "c2-007",
+  "set": "C2",
+  "number": 7,
+  "name": "Wimpod",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Ram",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "sowsow",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/007.webp",
+  "canonicalId": "c2-007",
+  "printIds": [
+   "c2-007",
+   "c2-119"
+  ]
+ },
+ {
+  "id": "c2-008",
+  "set": "C2",
+  "number": 8,
+  "name": "Golisopod",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Wimpod",
+  "hp": 120,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Armor Press",
+    "cost": "GGC",
+    "damage": "60",
+    "effect": "During your opponent's next turn, this Pokémon takes −30 damage from attacks."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Masakazu Fukuda",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/008.webp",
+  "canonicalId": "c2-008",
+  "printIds": [
+   "c2-008",
+   "c2-120"
+  ]
+ },
+ {
+  "id": "c2-009",
+  "set": "C2",
+  "number": 9,
+  "name": "Dhelmise",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Push Down",
+    "cost": "GG",
+    "damage": "50",
+    "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Midori Harada",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/009.webp",
+  "canonicalId": "c2-009",
+  "printIds": [
+   "c2-009"
+  ]
+ },
+ {
+  "id": "c2-010",
+  "set": "C2",
+  "number": 10,
+  "name": "Larvesta",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Ram",
+    "cost": "C",
+    "damage": "10",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kagemaru Himeno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/010.webp",
+  "canonicalId": "c2-010",
+  "printIds": [
+   "c2-010"
+  ]
+ },
+ {
+  "id": "c2-011",
+  "set": "C2",
+  "number": 11,
+  "name": "Volcarona",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 1",
+  "evolvesFrom": "Larvesta",
+  "hp": 120,
+  "retreat": 2,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Heat Wave",
+    "cost": "CC",
+    "damage": "30",
+    "effect": "Your opponent's Active Pokémon is now Burned."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "nagimiso",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/011.webp",
+  "canonicalId": "c2-011",
+  "printIds": [
+   "c2-011"
+  ]
+ },
+ {
+  "id": "c2-012",
+  "set": "C2",
+  "number": 12,
+  "name": "Fennekin",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scratch",
+    "cost": "R",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "kirisAki",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/012.webp",
+  "canonicalId": "c2-012",
+  "printIds": [
+   "c2-012",
+   "c2-090",
+   "sp1-017"
+  ]
+ },
+ {
+  "id": "c2-013",
+  "set": "C2",
+  "number": 13,
+  "name": "Braixen",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 1",
+  "evolvesFrom": "Fennekin",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Alluring Fireball",
+    "cost": "RR",
+    "damage": null,
+    "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Ligton",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/013.webp",
+  "canonicalId": "c2-013",
+  "printIds": [
+   "c2-013",
+   "c2-091"
+  ]
+ },
+ {
+  "id": "c2-014",
+  "set": "C2",
+  "number": 14,
+  "name": "Mega Delphox ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 2",
+  "evolvesFrom": "Braixen",
+  "hp": 210,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Mystic Flare",
+    "cost": "RRC",
+    "damage": "110",
+    "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "◊◊◊◊",
+  "rarityCode": "RR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 500,
+  "tradeCost": 5000,
+  "artist": "Keisuke Azuma",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/014.webp",
+  "canonicalId": "c2-014",
+  "printIds": [
+   "c2-014",
+   "c2-100",
+   "c2-109"
+  ]
+ },
+ {
+  "id": "c2-015",
+  "set": "C2",
+  "number": 15,
+  "name": "Sizzlipede",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Flare",
+    "cost": "RC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Yuka Morii",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/015.webp",
+  "canonicalId": "c2-015",
+  "printIds": [
+   "c2-015"
+  ]
+ },
+ {
+  "id": "c2-016",
+  "set": "C2",
+  "number": 16,
+  "name": "Centiskorch",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 1",
+  "evolvesFrom": "Sizzlipede",
+  "hp": 120,
+  "retreat": 3,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Heat Crawler",
+    "cost": "RRRC",
+    "damage": "120",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Shin Nagasawa",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/016.webp",
+  "canonicalId": "c2-016",
+  "printIds": [
+   "c2-016"
+  ]
+ },
+ {
+  "id": "c2-017",
+  "set": "C2",
+  "number": 17,
+  "name": "Horsea",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Razor Fin",
+    "cost": "W",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Yuriko Akase",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/017.webp",
+  "canonicalId": "c2-017",
+  "printIds": [
+   "c2-017"
+  ]
+ },
+ {
+  "id": "c2-018",
+  "set": "C2",
+  "number": 18,
+  "name": "Seadra",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Horsea",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Sharp Fin",
+    "cost": "W",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "AYUMI ODASHIMA",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/018.webp",
+  "canonicalId": "c2-018",
+  "printIds": [
+   "c2-018"
+  ]
+ },
+ {
+  "id": "c2-019",
+  "set": "C2",
+  "number": 19,
+  "name": "Kingdra",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 2",
+  "evolvesFrom": "Seadra",
+  "hp": 150,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Aqua Burst",
+    "cost": "W",
+    "damage": "30",
+    "effect": "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Kazumasa Yasukuni",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/019.webp",
+  "canonicalId": "c2-019",
+  "printIds": [
+   "c2-019",
+   "c2-121"
+  ]
+ },
+ {
+  "id": "c2-020",
+  "set": "C2",
+  "number": 20,
+  "name": "Staryu",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spinning Attack",
+    "cost": "WW",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Sumiyoshi Kizuki",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/020.webp",
+  "canonicalId": "c2-020",
+  "printIds": [
+   "c2-020"
+  ]
+ },
+ {
+  "id": "c2-021",
+  "set": "C2",
+  "number": 21,
+  "name": "Mega Starmie ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Staryu",
+  "hp": 190,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Galaxy Knuckle",
+    "cost": "WWW",
+    "damage": "150",
+    "effect": "This Pokémon also does 20 damage to itself."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "◊◊◊◊",
+  "rarityCode": "RR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 500,
+  "tradeCost": 5000,
+  "artist": "5ban Graphics",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/021.webp",
+  "canonicalId": "c2-021",
+  "printIds": [
+   "c2-021",
+   "c2-101",
+   "c2-110"
+  ]
+ },
+ {
+  "id": "c2-022",
+  "set": "C2",
+  "number": 22,
+  "name": "Lapras",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Tornado Shot",
+    "cost": "WW",
+    "damage": "40",
+    "effect": "Discard a [W] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "kodama",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/022.webp",
+  "canonicalId": "c2-022",
+  "printIds": [
+   "c2-022"
+  ]
+ },
+ {
+  "id": "c2-023",
+  "set": "C2",
+  "number": 23,
+  "name": "Wailmer",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 3,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Hold Still",
+    "cost": "CC",
+    "damage": null,
+    "effect": "Heal 30 damage from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Akino Fukuji",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/023.webp",
+  "canonicalId": "c2-023",
+  "printIds": [
+   "c2-023",
+   "c2-122"
+  ]
+ },
+ {
+  "id": "c2-024",
+  "set": "C2",
+  "number": 24,
+  "name": "Wailord",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Wailmer",
+  "hp": 200,
+  "retreat": 4,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Heavy Impact",
+    "cost": "WWCC",
+    "damage": "100",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "OOYAMA",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/024.webp",
+  "canonicalId": "c2-024",
+  "printIds": [
+   "c2-024"
+  ]
+ },
+ {
+  "id": "c2-025",
+  "set": "C2",
+  "number": 25,
+  "name": "Piplup ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 120,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bratty Bubble",
+    "cost": "W",
+    "damage": "40",
+    "effect": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "◊◊◊◊",
+  "rarityCode": "RR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 500,
+  "tradeCost": 5000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/025.webp",
+  "canonicalId": "c2-025",
+  "printIds": [
+   "c2-025",
+   "c2-102",
+   "c2-111",
+   "c2-131"
+  ]
+ },
+ {
+  "id": "c2-026",
+  "set": "C2",
+  "number": 26,
+  "name": "Wishiwashi",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 30,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dive",
+    "cost": "W",
+    "damage": "40",
+    "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "sui",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/026.webp",
+  "canonicalId": "c2-026",
+  "printIds": [
+   "c2-026",
+   "c2-092"
+  ]
+ },
+ {
+  "id": "c2-027",
+  "set": "C2",
+  "number": 27,
+  "name": "Mareanie",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Peck",
+    "cost": "W",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Sanosuke Sakuma",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/027.webp",
+  "canonicalId": "c2-027",
+  "printIds": [
+   "c2-027"
+  ]
+ },
+ {
+  "id": "c2-028",
+  "set": "C2",
+  "number": 28,
+  "name": "Toxapex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Mareanie",
+  "hp": 110,
+  "retreat": 3,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Pin Missile",
+    "cost": "WW",
+    "damage": "40",
+    "effect": "Flip 4 coins. This attack does 40 damage for each heads."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Masakazu Fukuda",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/028.webp",
+  "canonicalId": "c2-028",
+  "printIds": [
+   "c2-028"
+  ]
+ },
+ {
+  "id": "c2-029",
+  "set": "C2",
+  "number": 29,
+  "name": "Pikachu",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Volt Switch",
+    "cost": "L",
+    "damage": "20",
+    "effect": "Switch this Pokémon with 1 of your Benched [L] Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Sanosuke Sakuma",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/029.webp",
+  "canonicalId": "c2-029",
+  "printIds": [
+   "c2-029"
+  ]
+ },
+ {
+  "id": "c2-030",
+  "set": "C2",
+  "number": 30,
+  "name": "Alolan Raichu",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 1",
+  "evolvesFrom": "Pikachu",
+  "hp": 110,
+  "retreat": 2,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Zip-Zap Surfing",
+    "cost": "LLL",
+    "damage": "80",
+    "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Kouki Saitou",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/030.webp",
+  "canonicalId": "c2-030",
+  "printIds": [
+   "c2-030",
+   "c2-115"
+  ]
+ },
+ {
+  "id": "c2-031",
+  "set": "C2",
+  "number": 31,
+  "name": "Chinchou",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Gentle Slap",
+    "cost": "CC",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Yuka Morii",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/031.webp",
+  "canonicalId": "c2-031",
+  "printIds": [
+   "c2-031"
+  ]
+ },
+ {
+  "id": "c2-032",
+  "set": "C2",
+  "number": 32,
+  "name": "Lanturn",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 1",
+  "evolvesFrom": "Chinchou",
+  "hp": 120,
+  "retreat": 3,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Aqua Spark",
+    "cost": "LCC",
+    "damage": "60",
+    "effect": "If this Pokémon has any [W] Energy attached, this attack does 60 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Gemi",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/032.webp",
+  "canonicalId": "c2-032",
+  "printIds": [
+   "c2-032"
+  ]
+ },
+ {
+  "id": "c2-033",
+  "set": "C2",
+  "number": 33,
+  "name": "Rotom",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Junk Spark",
+    "cost": "LL",
+    "damage": "10",
+    "effect": "This attack does 10 more damage for each Item card in your discard pile."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Fujimoto Gold",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/033.webp",
+  "canonicalId": "c2-033",
+  "printIds": [
+   "c2-033"
+  ]
+ },
+ {
+  "id": "c2-034",
+  "set": "C2",
+  "number": 34,
+  "name": "Tynamo",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 40,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Thunder Wave",
+    "cost": "L",
+    "damage": "10",
+    "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "sui",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/034.webp",
+  "canonicalId": "c2-034",
+  "printIds": [
+   "c2-034",
+   "c2-123"
+  ]
+ },
+ {
+  "id": "c2-035",
+  "set": "C2",
+  "number": 35,
+  "name": "Eelektrik",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 1",
+  "evolvesFrom": "Tynamo",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Static Shock",
+    "cost": "L",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Uta",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/035.webp",
+  "canonicalId": "c2-035",
+  "printIds": [
+   "c2-035",
+   "c2-124"
+  ]
+ },
+ {
+  "id": "c2-036",
+  "set": "C2",
+  "number": 36,
+  "name": "Mega Eelektross ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 2",
+  "evolvesFrom": "Eelektrik",
+  "hp": 220,
+  "retreat": 3,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Thunderstrike Cannon",
+    "cost": "LLL",
+    "damage": "120",
+    "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "◊◊◊◊",
+  "rarityCode": "RR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 500,
+  "tradeCost": 5000,
+  "artist": "PLANETA Mamiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/036.webp",
+  "canonicalId": "c2-036",
+  "printIds": [
+   "c2-036",
+   "c2-103",
+   "c2-112",
+   "c2-130"
+  ]
+ },
+ {
+  "id": "c2-037",
+  "set": "C2",
+  "number": 37,
+  "name": "Stunfisk",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 90,
+  "retreat": 2,
+  "weakness": "Fighting",
+  "ability": {
+   "name": "Body Trap",
+   "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon."
+  },
+  "attacks": [
+   {
+    "name": "Flop",
+    "cost": "L",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Shin Nagasawa",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/037.webp",
+  "canonicalId": "c2-037",
+  "printIds": [
+   "c2-037"
+  ]
+ },
+ {
+  "id": "c2-038",
+  "set": "C2",
+  "number": 38,
+  "name": "Morpeko",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Electro Ball",
+    "cost": "L",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Sanosuke Sakuma",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/038.webp",
+  "canonicalId": "c2-038",
+  "printIds": [
+   "c2-038",
+   "c2-125"
+  ]
+ },
+ {
+  "id": "c2-039",
+  "set": "C2",
+  "number": 39,
+  "name": "Togepi",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Metal",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Fairy Wind",
+    "cost": "C",
+    "damage": "10",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Natsumi Yoshida",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/039.webp",
+  "canonicalId": "c2-039",
+  "printIds": [
+   "c2-039"
+  ]
+ },
+ {
+  "id": "c2-040",
+  "set": "C2",
+  "number": 40,
+  "name": "Togetic",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 1",
+  "evolvesFrom": "Togepi",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Metal",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Flap",
+    "cost": "C",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Narumi Sato",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/040.webp",
+  "canonicalId": "c2-040",
+  "printIds": [
+   "c2-040"
+  ]
+ },
+ {
+  "id": "c2-041",
+  "set": "C2",
+  "number": 41,
+  "name": "Togekiss",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 2",
+  "evolvesFrom": "Togetic",
+  "hp": 140,
+  "retreat": 1,
+  "weakness": "Metal",
+  "ability": {
+   "name": "Cheering Tailwind",
+   "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon."
+  },
+  "attacks": [
+   {
+    "name": "Speed Wing",
+    "cost": "CC",
+    "damage": "60",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "telu",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/041.webp",
+  "canonicalId": "c2-041",
+  "printIds": [
+   "c2-041",
+   "c2-093"
+  ]
+ },
+ {
+  "id": "c2-042",
+  "set": "C2",
+  "number": 42,
+  "name": "Natu",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Triple Strike",
+    "cost": "P",
+    "damage": "10",
+    "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "ryoma uratsuka",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/042.webp",
+  "canonicalId": "c2-042",
+  "printIds": [
+   "c2-042"
+  ]
+ },
+ {
+  "id": "c2-043",
+  "set": "C2",
+  "number": 43,
+  "name": "Xatu",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 1",
+  "evolvesFrom": "Natu",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Psychic",
+    "cost": "PP",
+    "damage": "10",
+    "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "sui",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/043.webp",
+  "canonicalId": "c2-043",
+  "printIds": [
+   "c2-043"
+  ]
+ },
+ {
+  "id": "c2-044",
+  "set": "C2",
+  "number": 44,
+  "name": "Sigilyph",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Powerjack",
+    "cost": "C",
+    "damage": "10",
+    "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Yuya Oka",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/044.webp",
+  "canonicalId": "c2-044",
+  "printIds": [
+   "c2-044",
+   "c2-126"
+  ]
+ },
+ {
+  "id": "c2-045",
+  "set": "C2",
+  "number": 45,
+  "name": "Frillish",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Rain Splash",
+    "cost": "CC",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "miki kudo",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/045.webp",
+  "canonicalId": "c2-045",
+  "printIds": [
+   "c2-045"
+  ]
+ },
+ {
+  "id": "c2-046",
+  "set": "C2",
+  "number": 46,
+  "name": "Jellicent",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 1",
+  "evolvesFrom": "Frillish",
+  "hp": 120,
+  "retreat": 2,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Wave Splash",
+    "cost": "CCC",
+    "damage": "70",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Takeshi Nakamura",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/046.webp",
+  "canonicalId": "c2-046",
+  "printIds": [
+   "c2-046"
+  ]
+ },
+ {
+  "id": "c2-047",
+  "set": "C2",
+  "number": 47,
+  "name": "Hoopa",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 120,
+  "retreat": 2,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Devilish Hands",
+    "cost": "PPP",
+    "damage": null,
+    "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/047.webp",
+  "canonicalId": "c2-047",
+  "printIds": [
+   "c2-047"
+  ]
+ },
+ {
+  "id": "c2-048",
+  "set": "C2",
+  "number": 48,
+  "name": "Sinistea",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 30,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dual Draw",
+    "cost": "C",
+    "damage": null,
+    "effect": "Each player draws a card."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kouki Saitou",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/048.webp",
+  "canonicalId": "c2-048",
+  "printIds": [
+   "c2-048"
+  ]
+ },
+ {
+  "id": "c2-049",
+  "set": "C2",
+  "number": 49,
+  "name": "Polteageist",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 1",
+  "evolvesFrom": "Sinistea",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Poltergeist",
+    "cost": "P",
+    "damage": "40",
+    "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Apios",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/049.webp",
+  "canonicalId": "c2-049",
+  "printIds": [
+   "c2-049",
+   "c2-094"
+  ]
+ },
+ {
+  "id": "c2-050",
+  "set": "C2",
+  "number": 50,
+  "name": "Machop",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Psychic",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Training",
+    "cost": "F",
+    "damage": null,
+    "effect": "Take a [F] Energy from your Energy Zone and attach it to this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "HYOGONOSUKE",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/050.webp",
+  "canonicalId": "c2-050",
+  "printIds": [
+   "c2-050"
+  ]
+ },
+ {
+  "id": "c2-051",
+  "set": "C2",
+  "number": 51,
+  "name": "Machoke",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Stage 1",
+  "evolvesFrom": "Machop",
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Psychic",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Beatdown",
+    "cost": "FFF",
+    "damage": "70",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Shin Nagasawa",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/051.webp",
+  "canonicalId": "c2-051",
+  "printIds": [
+   "c2-051"
+  ]
+ },
+ {
+  "id": "c2-052",
+  "set": "C2",
+  "number": 52,
+  "name": "Machamp",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Stage 2",
+  "evolvesFrom": "Machoke",
+  "hp": 150,
+  "retreat": 3,
+  "weakness": "Psychic",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Goal-Saving Chop",
+    "cost": "FFFC",
+    "damage": "100",
+    "effect": "During your opponent's next turn, they can't get any points."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Nisota Niso",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/052.webp",
+  "canonicalId": "c2-052",
+  "printIds": [
+   "c2-052",
+   "c2-095"
+  ]
+ },
+ {
+  "id": "c2-053",
+  "set": "C2",
+  "number": 53,
+  "name": "Barboach",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Slight Intrusion",
+    "cost": "F",
+    "damage": "30",
+    "effect": "This Pokémon also does 10 damage to itself."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Scav",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/053.webp",
+  "canonicalId": "c2-053",
+  "printIds": [
+   "c2-053"
+  ]
+ },
+ {
+  "id": "c2-054",
+  "set": "C2",
+  "number": 54,
+  "name": "Whiscash",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Stage 1",
+  "evolvesFrom": "Barboach",
+  "hp": 120,
+  "retreat": 3,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Fight Back",
+    "cost": "FF",
+    "damage": "40",
+    "effect": "If this Pokémon has damage on it, this attack does 60 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "kawayoo",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/054.webp",
+  "canonicalId": "c2-054",
+  "printIds": [
+   "c2-054"
+  ]
+ },
+ {
+  "id": "c2-055",
+  "set": "C2",
+  "number": 55,
+  "name": "Baltoy",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Sand Spray",
+    "cost": "C",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kyoko Umemoto",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/055.webp",
+  "canonicalId": "c2-055",
+  "printIds": [
+   "c2-055"
+  ]
+ },
+ {
+  "id": "c2-056",
+  "set": "C2",
+  "number": 56,
+  "name": "Claydol",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Stage 1",
+  "evolvesFrom": "Baltoy",
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Grass",
+  "ability": {
+   "name": "Seal in Clay",
+   "effect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand."
+  },
+  "attacks": [
+   {
+    "name": "Spinning Attack",
+    "cost": "CC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Shibuzoh.",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/056.webp",
+  "canonicalId": "c2-056",
+  "printIds": [
+   "c2-056"
+  ]
+ },
+ {
+  "id": "c2-057",
+  "set": "C2",
+  "number": 57,
+  "name": "Relicanth",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dive",
+    "cost": "CCC",
+    "damage": "50",
+    "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Taiga Kasai",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/057.webp",
+  "canonicalId": "c2-057",
+  "printIds": [
+   "c2-057"
+  ]
+ },
+ {
+  "id": "c2-058",
+  "set": "C2",
+  "number": 58,
+  "name": "Sandygast",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 80,
+  "retreat": 2,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Hook",
+    "cost": "FCC",
+    "damage": "50",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Masakazu Fukuda",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/058.webp",
+  "canonicalId": "c2-058",
+  "printIds": [
+   "c2-058"
+  ]
+ },
+ {
+  "id": "c2-059",
+  "set": "C2",
+  "number": 59,
+  "name": "Palossand",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Stage 1",
+  "evolvesFrom": "Sandygast",
+  "hp": 140,
+  "retreat": 4,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spooky Sand",
+    "cost": "FCCC",
+    "damage": "100",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kouki Saitou",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/059.webp",
+  "canonicalId": "c2-059",
+  "printIds": [
+   "c2-059"
+  ]
+ },
+ {
+  "id": "c2-060",
+  "set": "C2",
+  "number": 60,
+  "name": "Carvanha",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Darkness Fang",
+    "cost": "DD",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kyoko Umemoto",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/060.webp",
+  "canonicalId": "c2-060",
+  "printIds": [
+   "c2-060"
+  ]
+ },
+ {
+  "id": "c2-061",
+  "set": "C2",
+  "number": 61,
+  "name": "Sharpedo",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Stage 1",
+  "evolvesFrom": "Carvanha",
+  "hp": 100,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Crunch",
+    "cost": "DDD",
+    "damage": "70",
+    "effect": "Discard a random Energy from your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Tonji Matsuno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/061.webp",
+  "canonicalId": "c2-061",
+  "printIds": [
+   "c2-061"
+  ]
+ },
+ {
+  "id": "c2-062",
+  "set": "C2",
+  "number": 62,
+  "name": "Purrloin",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 50,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Cat Kick",
+    "cost": "D",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "0313",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/062.webp",
+  "canonicalId": "c2-062",
+  "printIds": [
+   "c2-062"
+  ]
+ },
+ {
+  "id": "c2-063",
+  "set": "C2",
+  "number": 63,
+  "name": "Liepard",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Stage 1",
+  "evolvesFrom": "Purrloin",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spike Draw",
+    "cost": "D",
+    "damage": "30",
+    "effect": "Draw a card."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Yoshioka",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/063.webp",
+  "canonicalId": "c2-063",
+  "printIds": [
+   "c2-063",
+   "c2-096"
+  ]
+ },
+ {
+  "id": "c2-064",
+  "set": "C2",
+  "number": 64,
+  "name": "Pawniard",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Cut",
+    "cost": "D",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "HYOGONOSUKE",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/064.webp",
+  "canonicalId": "c2-064",
+  "printIds": [
+   "c2-064"
+  ]
+ },
+ {
+  "id": "c2-065",
+  "set": "C2",
+  "number": 65,
+  "name": "Bisharp",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Stage 1",
+  "evolvesFrom": "Pawniard",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Slashing Strike",
+    "cost": "DC",
+    "damage": "90",
+    "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "kawayoo",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/065.webp",
+  "canonicalId": "c2-065",
+  "printIds": [
+   "c2-065"
+  ]
+ },
+ {
+  "id": "c2-066",
+  "set": "C2",
+  "number": 66,
+  "name": "Kingambit",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Stage 2",
+  "evolvesFrom": "Bisharp",
+  "hp": 150,
+  "retreat": 3,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Slashing Strike",
+    "cost": "DCC",
+    "damage": "130",
+    "effect": "During your next turn, this Pokémon can't use Slashing Strike."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Ryota Murayama",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/066.webp",
+  "canonicalId": "c2-066",
+  "printIds": [
+   "c2-066"
+  ]
+ },
+ {
+  "id": "c2-067",
+  "set": "C2",
+  "number": 67,
+  "name": "Skrelp",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spit Poison",
+    "cost": "D",
+    "damage": null,
+    "effect": "Your opponent's Active Pokémon is now Poisoned."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Tomokazu Komiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/067.webp",
+  "canonicalId": "c2-067",
+  "printIds": [
+   "c2-067"
+  ]
+ },
+ {
+  "id": "c2-068",
+  "set": "C2",
+  "number": 68,
+  "name": "Dragalge",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Stage 1",
+  "evolvesFrom": "Skrelp",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Smokescreen",
+    "cost": "D",
+    "damage": "40",
+    "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "NC Empire",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/068.webp",
+  "canonicalId": "c2-068",
+  "printIds": [
+   "c2-068"
+  ]
+ },
+ {
+  "id": "c2-069",
+  "set": "C2",
+  "number": 69,
+  "name": "Galarian Meowth",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Metal Claw",
+    "cost": "M",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "kirisAki",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/069.webp",
+  "canonicalId": "c2-069",
+  "printIds": [
+   "c2-069"
+  ]
+ },
+ {
+  "id": "c2-070",
+  "set": "C2",
+  "number": 70,
+  "name": "Galarian Perrserker ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Stage 1",
+  "evolvesFrom": "Galarian Meowth",
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scritch-Scratch Nails",
+    "cost": "MC",
+    "damage": "70",
+    "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "◊◊◊◊",
+  "rarityCode": "RR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 500,
+  "tradeCost": 5000,
+  "artist": "Nisota Niso",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/070.webp",
+  "canonicalId": "c2-070",
+  "printIds": [
+   "c2-070",
+   "c2-104",
+   "c2-113"
+  ]
+ },
+ {
+  "id": "c2-071",
+  "set": "C2",
+  "number": 71,
+  "name": "Mawile",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Surprise Attack",
+    "cost": "M",
+    "damage": "60",
+    "effect": "Flip a coin. If tails, this attack does nothing."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "sowsow",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/071.webp",
+  "canonicalId": "c2-071",
+  "printIds": [
+   "c2-071"
+  ]
+ },
+ {
+  "id": "c2-072",
+  "set": "C2",
+  "number": 72,
+  "name": "Jirachi",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Doom Desire",
+    "cost": "MC",
+    "damage": null,
+    "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "mashu",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/072.webp",
+  "canonicalId": "c2-072",
+  "printIds": [
+   "c2-072",
+   "c2-132"
+  ]
+ },
+ {
+  "id": "c2-073",
+  "set": "C2",
+  "number": 73,
+  "name": "Dreepy",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Dragon",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "none",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bite",
+    "cost": "C",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Akira Komayama",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/073.webp",
+  "canonicalId": "c2-073",
+  "printIds": [
+   "c2-073"
+  ]
+ },
+ {
+  "id": "c2-074",
+  "set": "C2",
+  "number": 74,
+  "name": "Drakloak",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Dragon",
+  "stage": "Stage 1",
+  "evolvesFrom": "Dreepy",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "none",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dragon Headbutt",
+    "cost": "RP",
+    "damage": "60",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "kurumitsu",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/074.webp",
+  "canonicalId": "c2-074",
+  "printIds": [
+   "c2-074"
+  ]
+ },
+ {
+  "id": "c2-075",
+  "set": "C2",
+  "number": 75,
+  "name": "Dragapult",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Dragon",
+  "stage": "Stage 2",
+  "evolvesFrom": "Drakloak",
+  "hp": 150,
+  "retreat": 1,
+  "weakness": "none",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dragon Darts",
+    "cost": "RPC",
+    "damage": null,
+    "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊◊",
+  "rarityCode": "R",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 150,
+  "tradeCost": 1200,
+  "artist": "Teeziro",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/075.webp",
+  "canonicalId": "c2-075",
+  "printIds": [
+   "c2-075",
+   "c2-097"
+  ]
+ },
+ {
+  "id": "c2-076",
+  "set": "C2",
+  "number": 76,
+  "name": "Pidgey",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 50,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Quick Attack",
+    "cost": "C",
+    "damage": "10",
+    "effect": "Flip a coin. If heads, this attack does 20 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Sumiyoshi Kizuki",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/076.webp",
+  "canonicalId": "c2-076",
+  "printIds": [
+   "c2-076"
+  ]
+ },
+ {
+  "id": "c2-077",
+  "set": "C2",
+  "number": 77,
+  "name": "Pidgeotto",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Stage 1",
+  "evolvesFrom": "Pidgey",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Peck Bugs",
+    "cost": "CC",
+    "damage": "30",
+    "effect": "If your opponent's Active Pokémon is a [G] Pokémon, this attack does 40 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Kariya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/077.webp",
+  "canonicalId": "c2-077",
+  "printIds": [
+   "c2-077"
+  ]
+ },
+ {
+  "id": "c2-078",
+  "set": "C2",
+  "number": 78,
+  "name": "Pidgeot",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Stage 2",
+  "evolvesFrom": "Pidgeotto",
+  "hp": 130,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": {
+   "name": "Mach Draw",
+   "effect": "Once during your turn, you may use this Ability. Draw a card."
+  },
+  "attacks": [
+   {
+    "name": "Wing Attack",
+    "cost": "CC",
+    "damage": "70",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Tomokazu Komiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/078.webp",
+  "canonicalId": "c2-078",
+  "printIds": [
+   "c2-078"
+  ]
+ },
+ {
+  "id": "c2-079",
+  "set": "C2",
+  "number": 79,
+  "name": "Lugia ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Cutting Wind",
+    "cost": "CCC",
+    "damage": "50",
+    "effect": null
+   },
+   {
+    "name": "Sea Guardian’s Storm",
+    "cost": "CCCC",
+    "damage": "200",
+    "effect": "Discard all Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "◊◊◊◊",
+  "rarityCode": "RR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 500,
+  "tradeCost": 5000,
+  "artist": "toriyufu",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/079.webp",
+  "canonicalId": "c2-079",
+  "printIds": [
+   "c2-079",
+   "c2-105",
+   "c2-114",
+   "c2-116"
+  ]
+ },
+ {
+  "id": "c2-080",
+  "set": "C2",
+  "number": 80,
+  "name": "Oranguru",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Whap Down",
+    "cost": "CC",
+    "damage": "50",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Toshinao Aoki",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/080.webp",
+  "canonicalId": "c2-080",
+  "printIds": [
+   "c2-080"
+  ]
+ },
+ {
+  "id": "c2-081",
+  "set": "C2",
+  "number": 81,
+  "name": "Shroodle",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spray Fluid",
+    "cost": "C",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊",
+  "rarityCode": "C",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 35,
+  "tradeCost": 0,
+  "artist": "Anesaki Dynamic",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/081.webp",
+  "canonicalId": "c2-081",
+  "printIds": [
+   "c2-081",
+   "c2-098"
+  ]
+ },
+ {
+  "id": "c2-082",
+  "set": "C2",
+  "number": 82,
+  "name": "Grafaiai",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Stage 1",
+  "evolvesFrom": "Shroodle",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Venomous Hit",
+    "cost": "CC",
+    "damage": "50",
+    "effect": "Your opponent's Active Pokémon is now Poisoned."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Natsumi Miyanose",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/082.webp",
+  "canonicalId": "c2-082",
+  "printIds": [
+   "c2-082"
+  ]
+ },
+ {
+  "id": "c2-083",
+  "set": "C2",
+  "number": 83,
+  "name": "Silver Feather",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Item",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Attach 2 [ W ] Energy from your discard pile to your Active Lugia ex.",
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Toyste Beach",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/083.webp",
+  "canonicalId": "c2-083",
+  "printIds": [
+   "c2-083",
+   "c2-099"
+  ]
+ },
+ {
+  "id": "c2-084",
+  "set": "C2",
+  "number": 84,
+  "name": "Giant Bomb",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Tool",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Studio Bora Inc.",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/084.webp",
+  "canonicalId": "c2-084",
+  "printIds": [
+   "c2-084"
+  ]
+ },
+ {
+  "id": "c2-085",
+  "set": "C2",
+  "number": 85,
+  "name": "Canari",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Put 2 random Basic [ L ] Pokémon from your deck into your hand.",
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Cona Nitanda",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/085.webp",
+  "canonicalId": "c2-085",
+  "printIds": [
+   "c2-085",
+   "c2-106"
+  ]
+ },
+ {
+  "id": "c2-086",
+  "set": "C2",
+  "number": 86,
+  "name": "Grimsley",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "hncl",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/086.webp",
+  "canonicalId": "c2-086",
+  "printIds": [
+   "c2-086",
+   "c2-107"
+  ]
+ },
+ {
+  "id": "c2-087",
+  "set": "C2",
+  "number": 87,
+  "name": "Young Expeditioner",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon.",
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "Yuu Nishida",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/087.webp",
+  "canonicalId": "c2-087",
+  "printIds": [
+   "c2-087",
+   "c2-108"
+  ]
+ },
+ {
+  "id": "c2-088",
+  "set": "C2",
+  "number": 88,
+  "name": "Sunken Temple",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Stadium",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+  "ex": false,
+  "mega": false,
+  "rarity": "◊◊",
+  "rarityCode": "U",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 70,
+  "tradeCost": 0,
+  "artist": "AYUMI ODASHIMA",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/088.webp",
+  "canonicalId": "c2-088",
+  "printIds": [
+   "c2-088"
+  ]
+ },
+ {
+  "id": "c2-089",
+  "set": "C2",
+  "number": 89,
+  "name": "Bellossom",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 2",
+  "evolvesFrom": "Gloom",
+  "hp": 130,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Petal Blizzard",
+    "cost": "GG",
+    "damage": null,
+    "effect": "This attack does 40 damage to each of your opponent's Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Akino Fukuji",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/089.webp",
+  "canonicalId": "c2-003",
+  "printIds": [
+   "c2-089",
+   "c2-003"
+  ]
+ },
+ {
+  "id": "c2-090",
+  "set": "C2",
+  "number": 90,
+  "name": "Fennekin",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scratch",
+    "cost": "R",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Tika Matsuno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/090.webp",
+  "canonicalId": "c2-012",
+  "printIds": [
+   "c2-090",
+   "c2-012",
+   "sp1-017"
+  ]
+ },
+ {
+  "id": "c2-091",
+  "set": "C2",
+  "number": 91,
+  "name": "Braixen",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 1",
+  "evolvesFrom": "Fennekin",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Alluring Fireball",
+    "cost": "RR",
+    "damage": null,
+    "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Tika Matsuno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/091.webp",
+  "canonicalId": "c2-013",
+  "printIds": [
+   "c2-091",
+   "c2-013"
+  ]
+ },
+ {
+  "id": "c2-092",
+  "set": "C2",
+  "number": 92,
+  "name": "Wishiwashi",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 30,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dive",
+    "cost": "W",
+    "damage": "40",
+    "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Gemi",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/092.webp",
+  "canonicalId": "c2-026",
+  "printIds": [
+   "c2-092",
+   "c2-026"
+  ]
+ },
+ {
+  "id": "c2-093",
+  "set": "C2",
+  "number": 93,
+  "name": "Togekiss",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 2",
+  "evolvesFrom": "Togetic",
+  "hp": 140,
+  "retreat": 1,
+  "weakness": "Metal",
+  "ability": {
+   "name": "Cheering Tailwind",
+   "effect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon."
+  },
+  "attacks": [
+   {
+    "name": "Speed Wing",
+    "cost": "CC",
+    "damage": "60",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Taiga Kayama",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/093.webp",
+  "canonicalId": "c2-041",
+  "printIds": [
+   "c2-093",
+   "c2-041"
+  ]
+ },
+ {
+  "id": "c2-094",
+  "set": "C2",
+  "number": 94,
+  "name": "Polteageist",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Stage 1",
+  "evolvesFrom": "Sinistea",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Poltergeist",
+    "cost": "P",
+    "damage": "40",
+    "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "CHORISO",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/094.webp",
+  "canonicalId": "c2-049",
+  "printIds": [
+   "c2-094",
+   "c2-049"
+  ]
+ },
+ {
+  "id": "c2-095",
+  "set": "C2",
+  "number": 95,
+  "name": "Machamp",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fighting",
+  "stage": "Stage 2",
+  "evolvesFrom": "Machoke",
+  "hp": 150,
+  "retreat": 3,
+  "weakness": "Psychic",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Goal-Saving Chop",
+    "cost": "FFFC",
+    "damage": "100",
+    "effect": "During your opponent's next turn, they can't get any points."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Yoichi Takahashi",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/095.webp",
+  "canonicalId": "c2-052",
+  "printIds": [
+   "c2-095",
+   "c2-052"
+  ]
+ },
+ {
+  "id": "c2-096",
+  "set": "C2",
+  "number": 96,
+  "name": "Liepard",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Darkness",
+  "stage": "Stage 1",
+  "evolvesFrom": "Purrloin",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Grass",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spike Draw",
+    "cost": "D",
+    "damage": "30",
+    "effect": "Draw a card."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Yoriyuki Ikegami",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/096.webp",
+  "canonicalId": "c2-063",
+  "printIds": [
+   "c2-096",
+   "c2-063"
+  ]
+ },
+ {
+  "id": "c2-097",
+  "set": "C2",
+  "number": 97,
+  "name": "Dragapult",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Dragon",
+  "stage": "Stage 2",
+  "evolvesFrom": "Drakloak",
+  "hp": 150,
+  "retreat": 1,
+  "weakness": "none",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Dragon Darts",
+    "cost": "RPC",
+    "damage": null,
+    "effect": "This attack does 60 damage to 2 of your opponent's Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Apios",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/097.webp",
+  "canonicalId": "c2-075",
+  "printIds": [
+   "c2-097",
+   "c2-075"
+  ]
+ },
+ {
+  "id": "c2-098",
+  "set": "C2",
+  "number": 98,
+  "name": "Shroodle",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Spray Fluid",
+    "cost": "C",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "Hataya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/098.webp",
+  "canonicalId": "c2-081",
+  "printIds": [
+   "c2-098",
+   "c2-081"
+  ]
+ },
+ {
+  "id": "c2-099",
+  "set": "C2",
+  "number": 99,
+  "name": "Silver Feather",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Item",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Attach 2 [ W ] Energy from your discard pile to your Active Lugia ex.",
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "AR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 400,
+  "tradeCost": 4000,
+  "artist": "matazo",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/099.webp",
+  "canonicalId": "c2-083",
+  "printIds": [
+   "c2-099",
+   "c2-083"
+  ]
+ },
+ {
+  "id": "c2-100",
+  "set": "C2",
+  "number": 100,
+  "name": "Mega Delphox ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 2",
+  "evolvesFrom": "Braixen",
+  "hp": 210,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Mystic Flare",
+    "cost": "RRC",
+    "damage": "110",
+    "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Keisuke Azuma",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/100.webp",
+  "canonicalId": "c2-014",
+  "printIds": [
+   "c2-100",
+   "c2-014",
+   "c2-109"
+  ]
+ },
+ {
+  "id": "c2-101",
+  "set": "C2",
+  "number": 101,
+  "name": "Mega Starmie ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Staryu",
+  "hp": 190,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Galaxy Knuckle",
+    "cost": "WWW",
+    "damage": "150",
+    "effect": "This Pokémon also does 20 damage to itself."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "5ban Graphics",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/101.webp",
+  "canonicalId": "c2-021",
+  "printIds": [
+   "c2-101",
+   "c2-021",
+   "c2-110"
+  ]
+ },
+ {
+  "id": "c2-102",
+  "set": "C2",
+  "number": 102,
+  "name": "Piplup ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 120,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bratty Bubble",
+    "cost": "W",
+    "damage": "40",
+    "effect": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/102.webp",
+  "canonicalId": "c2-025",
+  "printIds": [
+   "c2-102",
+   "c2-025",
+   "c2-111",
+   "c2-131"
+  ]
+ },
+ {
+  "id": "c2-103",
+  "set": "C2",
+  "number": 103,
+  "name": "Mega Eelektross ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 2",
+  "evolvesFrom": "Eelektrik",
+  "hp": 220,
+  "retreat": 3,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Thunderstrike Cannon",
+    "cost": "LLL",
+    "damage": "120",
+    "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "PLANETA Mamiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/103.webp",
+  "canonicalId": "c2-036",
+  "printIds": [
+   "c2-103",
+   "c2-036",
+   "c2-112",
+   "c2-130"
+  ]
+ },
+ {
+  "id": "c2-104",
+  "set": "C2",
+  "number": 104,
+  "name": "Galarian Perrserker ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Stage 1",
+  "evolvesFrom": "Galarian Meowth",
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scritch-Scratch Nails",
+    "cost": "MC",
+    "damage": "70",
+    "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/104.webp",
+  "canonicalId": "c2-070",
+  "printIds": [
+   "c2-104",
+   "c2-070",
+   "c2-113"
+  ]
+ },
+ {
+  "id": "c2-105",
+  "set": "C2",
+  "number": 105,
+  "name": "Lugia ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Cutting Wind",
+    "cost": "CCC",
+    "damage": "50",
+    "effect": null
+   },
+   {
+    "name": "Sea Guardian’s Storm",
+    "cost": "CCCC",
+    "damage": "200",
+    "effect": "Discard all Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/105.webp",
+  "canonicalId": "c2-079",
+  "printIds": [
+   "c2-105",
+   "c2-079",
+   "c2-114",
+   "c2-116"
+  ]
+ },
+ {
+  "id": "c2-106",
+  "set": "C2",
+  "number": 106,
+  "name": "Canari",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Put 2 random Basic [ L ] Pokémon from your deck into your hand.",
+  "ex": false,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Cona Nitanda",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/106.webp",
+  "canonicalId": "c2-085",
+  "printIds": [
+   "c2-106",
+   "c2-085"
+  ]
+ },
+ {
+  "id": "c2-107",
+  "set": "C2",
+  "number": 107,
+  "name": "Grimsley",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+  "ex": false,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "hncl",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/107.webp",
+  "canonicalId": "c2-086",
+  "printIds": [
+   "c2-107",
+   "c2-086"
+  ]
+ },
+ {
+  "id": "c2-108",
+  "set": "C2",
+  "number": 108,
+  "name": "Young Expeditioner",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon.",
+  "ex": false,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Yuu Nishida",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/108.webp",
+  "canonicalId": "c2-087",
+  "printIds": [
+   "c2-108",
+   "c2-087"
+  ]
+ },
+ {
+  "id": "c2-109",
+  "set": "C2",
+  "number": 109,
+  "name": "Mega Delphox ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 2",
+  "evolvesFrom": "Braixen",
+  "hp": 210,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Mystic Flare",
+    "cost": "RRC",
+    "damage": "110",
+    "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SAR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Tika Matsuno",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/109.webp",
+  "canonicalId": "c2-014",
+  "printIds": [
+   "c2-109",
+   "c2-014",
+   "c2-100"
+  ]
+ },
+ {
+  "id": "c2-110",
+  "set": "C2",
+  "number": 110,
+  "name": "Mega Starmie ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Staryu",
+  "hp": 190,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Galaxy Knuckle",
+    "cost": "WWW",
+    "damage": "150",
+    "effect": "This Pokémon also does 20 damage to itself."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SAR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Tomokazu Komiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/110.webp",
+  "canonicalId": "c2-021",
+  "printIds": [
+   "c2-110",
+   "c2-021",
+   "c2-101"
+  ]
+ },
+ {
+  "id": "c2-111",
+  "set": "C2",
+  "number": 111,
+  "name": "Piplup ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 120,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bratty Bubble",
+    "cost": "W",
+    "damage": "40",
+    "effect": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SAR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Takeshi Nakamura",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/111.webp",
+  "canonicalId": "c2-025",
+  "printIds": [
+   "c2-111",
+   "c2-025",
+   "c2-102",
+   "c2-131"
+  ]
+ },
+ {
+  "id": "c2-112",
+  "set": "C2",
+  "number": 112,
+  "name": "Mega Eelektross ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 2",
+  "evolvesFrom": "Eelektrik",
+  "hp": 220,
+  "retreat": 3,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Thunderstrike Cannon",
+    "cost": "LLL",
+    "damage": "120",
+    "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SAR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "Kazuki Minami",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/112.webp",
+  "canonicalId": "c2-036",
+  "printIds": [
+   "c2-112",
+   "c2-036",
+   "c2-103",
+   "c2-130"
+  ]
+ },
+ {
+  "id": "c2-113",
+  "set": "C2",
+  "number": 113,
+  "name": "Galarian Perrserker ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Stage 1",
+  "evolvesFrom": "Galarian Meowth",
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scritch-Scratch Nails",
+    "cost": "MC",
+    "damage": "70",
+    "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SAR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "MINAMINAMI Take",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/113.webp",
+  "canonicalId": "c2-070",
+  "printIds": [
+   "c2-113",
+   "c2-070",
+   "c2-104"
+  ]
+ },
+ {
+  "id": "c2-114",
+  "set": "C2",
+  "number": 114,
+  "name": "Lugia ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Cutting Wind",
+    "cost": "CCC",
+    "damage": "50",
+    "effect": null
+   },
+   {
+    "name": "Sea Guardian’s Storm",
+    "cost": "CCCC",
+    "damage": "200",
+    "effect": "Discard all Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SAR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1250,
+  "tradeCost": 25000,
+  "artist": "danciao",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/114.webp",
+  "canonicalId": "c2-079",
+  "printIds": [
+   "c2-114",
+   "c2-079",
+   "c2-105",
+   "c2-116"
+  ]
+ },
+ {
+  "id": "c2-115",
+  "set": "C2",
+  "number": 115,
+  "name": "Alolan Raichu",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 1",
+  "evolvesFrom": "Pikachu",
+  "hp": 110,
+  "retreat": 2,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Zip-Zap Surfing",
+    "cost": "LLL",
+    "damage": "80",
+    "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆☆☆",
+  "rarityCode": "IM",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1500,
+  "tradeCost": null,
+  "artist": "Natsumi Yoshida",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/115.webp",
+  "canonicalId": "c2-030",
+  "printIds": [
+   "c2-115",
+   "c2-030"
+  ]
+ },
+ {
+  "id": "c2-116",
+  "set": "C2",
+  "number": 116,
+  "name": "Lugia ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 150,
+  "retreat": 2,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Cutting Wind",
+    "cost": "CCC",
+    "damage": "50",
+    "effect": null
+   },
+   {
+    "name": "Sea Guardian’s Storm",
+    "cost": "CCCC",
+    "damage": "200",
+    "effect": "Discard all Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆☆",
+  "rarityCode": "IM",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1500,
+  "tradeCost": null,
+  "artist": "REND",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/116.webp",
+  "canonicalId": "c2-079",
+  "printIds": [
+   "c2-116",
+   "c2-079",
+   "c2-105",
+   "c2-114"
+  ]
+ },
+ {
+  "id": "c2-117",
+  "set": "C2",
+  "number": 117,
+  "name": "Venonat",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Beam",
+    "cost": "CC",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/117.webp",
+  "canonicalId": "c2-004",
+  "printIds": [
+   "c2-117",
+   "c2-004"
+  ]
+ },
+ {
+  "id": "c2-118",
+  "set": "C2",
+  "number": 118,
+  "name": "Venomoth",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Venonat",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": {
+   "name": "Stinging Scales",
+   "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it."
+  },
+  "attacks": [
+   {
+    "name": "Flap",
+    "cost": "CC",
+    "damage": "50",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/118.webp",
+  "canonicalId": "c2-005",
+  "printIds": [
+   "c2-118",
+   "c2-005"
+  ]
+ },
+ {
+  "id": "c2-119",
+  "set": "C2",
+  "number": 119,
+  "name": "Wimpod",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Ram",
+    "cost": "GC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/119.webp",
+  "canonicalId": "c2-007",
+  "printIds": [
+   "c2-119",
+   "c2-007"
+  ]
+ },
+ {
+  "id": "c2-120",
+  "set": "C2",
+  "number": 120,
+  "name": "Golisopod",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Wimpod",
+  "hp": 120,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Armor Press",
+    "cost": "GGC",
+    "damage": "60",
+    "effect": "During your opponent's next turn, this Pokémon takes −30 damage from attacks."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/120.webp",
+  "canonicalId": "c2-008",
+  "printIds": [
+   "c2-120",
+   "c2-008"
+  ]
+ },
+ {
+  "id": "c2-121",
+  "set": "C2",
+  "number": 121,
+  "name": "Kingdra",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 2",
+  "evolvesFrom": "Seadra",
+  "hp": 150,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Aqua Burst",
+    "cost": "W",
+    "damage": "30",
+    "effect": "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Taiga Kasai",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/121.webp",
+  "canonicalId": "c2-019",
+  "printIds": [
+   "c2-121",
+   "c2-019"
+  ]
+ },
+ {
+  "id": "c2-122",
+  "set": "C2",
+  "number": 122,
+  "name": "Wailmer",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 3,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Hold Still",
+    "cost": "CC",
+    "damage": null,
+    "effect": "Heal 30 damage from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "MAHOU",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/122.webp",
+  "canonicalId": "c2-023",
+  "printIds": [
+   "c2-122",
+   "c2-023"
+  ]
+ },
+ {
+  "id": "c2-123",
+  "set": "C2",
+  "number": 123,
+  "name": "Tynamo",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 40,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Thunder Wave",
+    "cost": "L",
+    "damage": "10",
+    "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/123.webp",
+  "canonicalId": "c2-034",
+  "printIds": [
+   "c2-123",
+   "c2-034"
+  ]
+ },
+ {
+  "id": "c2-124",
+  "set": "C2",
+  "number": 124,
+  "name": "Eelektrik",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 1",
+  "evolvesFrom": "Tynamo",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Static Shock",
+    "cost": "L",
+    "damage": "30",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Souichirou Gunjima",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/124.webp",
+  "canonicalId": "c2-035",
+  "printIds": [
+   "c2-124",
+   "c2-035"
+  ]
+ },
+ {
+  "id": "c2-125",
+  "set": "C2",
+  "number": 125,
+  "name": "Morpeko",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Electro Ball",
+    "cost": "L",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "MAHOU",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/125.webp",
+  "canonicalId": "c2-038",
+  "printIds": [
+   "c2-125",
+   "c2-038"
+  ]
+ },
+ {
+  "id": "c2-126",
+  "set": "C2",
+  "number": 126,
+  "name": "Sigilyph",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Darkness",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Powerjack",
+    "cost": "C",
+    "damage": "10",
+    "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "☆",
+  "rarityCode": "S",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1000,
+  "tradeCost": 10000,
+  "artist": "Taiga Kasai",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/126.webp",
+  "canonicalId": "c2-044",
+  "printIds": [
+   "c2-126",
+   "c2-044"
+  ]
+ },
+ {
+  "id": "c2-127",
+  "set": "C2",
+  "number": 127,
+  "name": "Alolan Exeggutor ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Exeggcute",
+  "hp": 180,
+  "retreat": 4,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Long-Neck Hammering",
+    "cost": "GGG",
+    "damage": "100",
+    "effect": "1 of your opponent's Benched Pokémon is chosen at random. This attack also does 50 damage to it."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SSR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1350,
+  "tradeCost": 30000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/127.webp",
+  "canonicalId": "c1-005",
+  "printIds": [
+   "c2-127",
+   "c1-005",
+   "c1-153",
+   "c1-171"
+  ]
+ },
+ {
+  "id": "c2-128",
+  "set": "C2",
+  "number": 128,
+  "name": "Wailord ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Stage 1",
+  "evolvesFrom": "Wailmer",
+  "hp": 250,
+  "retreat": 4,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Wondrous Waves",
+    "cost": "WWWW",
+    "damage": "100",
+    "effect": "This Pokémon recovers from all Special Conditions."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SSR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1350,
+  "tradeCost": 30000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/128.webp",
+  "canonicalId": "b4-037",
+  "printIds": [
+   "c2-128",
+   "b4-037",
+   "b4-183",
+   "b4-197",
+   "b4b-068"
+  ]
+ },
+ {
+  "id": "c2-129",
+  "set": "C2",
+  "number": 129,
+  "name": "Rotom ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 120,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Junk Spark",
+    "cost": "LL",
+    "damage": "30",
+    "effect": "This attack does 10 more damage for each Item card in your discard pile."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "☆☆",
+  "rarityCode": "SSR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1350,
+  "tradeCost": 30000,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/129.webp",
+  "canonicalId": "b4-055",
+  "printIds": [
+   "c2-129",
+   "b4-055",
+   "b4-184",
+   "b4-202",
+   "b4b-093"
+  ]
+ },
+ {
+  "id": "c2-130",
+  "set": "C2",
+  "number": 130,
+  "name": "Mega Eelektross ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 2",
+  "evolvesFrom": "Eelektrik",
+  "hp": 220,
+  "retreat": 3,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Thunderstrike Cannon",
+    "cost": "LLL",
+    "damage": "120",
+    "effect": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "☆☆",
+  "rarityCode": "SSR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 1350,
+  "tradeCost": 30000,
+  "artist": "PLANETA Mamiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/130.webp",
+  "canonicalId": "c2-036",
+  "printIds": [
+   "c2-130",
+   "c2-036",
+   "c2-103",
+   "c2-112"
+  ]
+ },
+ {
+  "id": "c2-131",
+  "set": "C2",
+  "number": 131,
+  "name": "Piplup ex",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Water",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 120,
+  "retreat": 1,
+  "weakness": "Lightning",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Bratty Bubble",
+    "cost": "W",
+    "damage": "40",
+    "effect": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": false,
+  "rarity": "Crown Rare",
+  "rarityCode": "UR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 2500,
+  "tradeCost": null,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/131.webp",
+  "canonicalId": "c2-025",
+  "printIds": [
+   "c2-131",
+   "c2-025",
+   "c2-102",
+   "c2-111"
+  ]
+ },
+ {
+  "id": "c2-132",
+  "set": "C2",
+  "number": 132,
+  "name": "Jirachi",
+  "setName": "Legend of the Silver Ocean",
+  "releaseDate": "2026-12-16",
+  "category": "Pokemon",
+  "subtype": "Metal",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Doom Desire",
+    "cost": "MC",
+    "damage": null,
+    "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Crown Rare",
+  "rarityCode": "UR",
+  "packs": [
+   "Legend of the Silver Ocean"
+  ],
+  "packPoints": 2500,
+  "tradeCost": null,
+  "artist": "PLANETA CG Works",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/132.webp",
+  "canonicalId": "c2-072",
+  "printIds": [
+   "c2-132",
+   "c2-072"
   ]
  },
  {
@@ -190494,9 +195879,11 @@
   "tradeCost": 4000,
   "artist": "Saboteri",
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/017.webp",
-  "canonicalId": "sp1-017",
+  "canonicalId": "c2-012",
   "printIds": [
-   "sp1-017"
+   "sp1-017",
+   "c2-012",
+   "c2-090"
   ]
  },
  {
