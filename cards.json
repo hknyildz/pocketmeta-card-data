@@ -85514,7 +85514,8 @@
    "b3b-094",
    "b4b-088",
    "b4b-295",
-   "pb-015"
+   "pb-015",
+   "pc-025"
   ]
  },
  {
@@ -85557,7 +85558,8 @@
    "b1-083",
    "b3b-095",
    "b4b-089",
-   "b4b-296"
+   "b4b-296",
+   "pc-026"
   ]
  },
  {
@@ -85598,7 +85600,8 @@
   "canonicalId": "b1-084",
   "printIds": [
    "b1-084",
-   "b3b-096"
+   "b3b-096",
+   "pc-027"
   ]
  },
  {
@@ -138232,7 +138235,8 @@
    "b1-082",
    "b4b-088",
    "b4b-295",
-   "pb-015"
+   "pb-015",
+   "pc-025"
   ]
  },
  {
@@ -138275,7 +138279,8 @@
    "b3b-095",
    "b1-083",
    "b4b-089",
-   "b4b-296"
+   "b4b-296",
+   "pc-026"
   ]
  },
  {
@@ -138316,7 +138321,8 @@
   "canonicalId": "b1-084",
   "printIds": [
    "b3b-096",
-   "b1-084"
+   "b1-084",
+   "pc-027"
   ]
  },
  {
@@ -156804,7 +156810,8 @@
    "b1-082",
    "b3b-094",
    "b4b-295",
-   "pb-015"
+   "pb-015",
+   "pc-025"
   ]
  },
  {
@@ -156847,7 +156854,8 @@
    "b4b-089",
    "b1-083",
    "b3b-095",
-   "b4b-296"
+   "b4b-296",
+   "pc-026"
   ]
  },
  {
@@ -165550,7 +165558,8 @@
    "b1-082",
    "b3b-094",
    "b4b-088",
-   "pb-015"
+   "pb-015",
+   "pc-025"
   ]
  },
  {
@@ -165593,7 +165602,8 @@
    "b4b-296",
    "b1-083",
    "b3b-095",
-   "b4b-089"
+   "b4b-089",
+   "pc-026"
   ]
  },
  {
@@ -180279,7 +180289,8 @@
   "canonicalId": "c2-005",
   "printIds": [
    "c2-005",
-   "c2-118"
+   "c2-118",
+   "pc-014"
   ]
  },
  {
@@ -180563,6 +180574,7 @@
   "printIds": [
    "c2-012",
    "c2-090",
+   "pc-020",
    "sp1-017"
   ]
  },
@@ -181664,7 +181676,8 @@
   "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c2/039.webp",
   "canonicalId": "c2-039",
   "printIds": [
-   "c2-039"
+   "c2-039",
+   "pc-024"
   ]
  },
  {
@@ -183697,6 +183710,7 @@
   "printIds": [
    "c2-090",
    "c2-012",
+   "pc-020",
    "sp1-017"
   ]
  },
@@ -184861,7 +184875,8 @@
   "canonicalId": "c2-005",
   "printIds": [
    "c2-118",
-   "c2-005"
+   "c2-005",
+   "pc-014"
   ]
  },
  {
@@ -190965,7 +190980,8 @@
    "b1-082",
    "b3b-094",
    "b4b-088",
-   "b4b-295"
+   "b4b-295",
+   "pc-025"
   ]
  },
  {
@@ -195202,6 +195218,579 @@
   ]
  },
  {
+  "id": "pc-014",
+  "set": "P-C",
+  "number": 14,
+  "name": "Venomoth",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Venonat",
+  "hp": 80,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": {
+   "name": "Stinging Scales",
+   "effect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it."
+  },
+  "attacks": [
+   {
+    "name": "Flap",
+    "cost": "CC",
+    "damage": "50",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "R",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "osare",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/014.webp",
+  "canonicalId": "c2-005",
+  "printIds": [
+   "pc-014",
+   "c2-005",
+   "c2-118"
+  ]
+ },
+ {
+  "id": "pc-015",
+  "set": "P-C",
+  "number": 15,
+  "name": "Bellsprout",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Trip Over",
+    "cost": "G",
+    "damage": "10",
+    "effect": "Flip a coin. If heads, this attack does 20 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "C",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "Sekio",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/015.webp",
+  "canonicalId": "pc-015",
+  "printIds": [
+   "pc-015"
+  ]
+ },
+ {
+  "id": "pc-016",
+  "set": "P-C",
+  "number": 16,
+  "name": "Weepinbell",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 1",
+  "evolvesFrom": "Bellsprout",
+  "hp": 90,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Blot",
+    "cost": "GC",
+    "damage": "30",
+    "effect": "Heal 10 damage from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "C",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "Shibuzoh.",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/016.webp",
+  "canonicalId": "pc-016",
+  "printIds": [
+   "pc-016"
+  ]
+ },
+ {
+  "id": "pc-017",
+  "set": "P-C",
+  "number": 17,
+  "name": "Mega Victreebel ex",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Stage 2",
+  "evolvesFrom": "Weepinbell",
+  "hp": 230,
+  "retreat": 3,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Noxious Acid",
+    "cost": "GG",
+    "damage": "80",
+    "effect": "Your opponent's Active Pokémon is now Poisoned. Do 30 damage to this Pokémon instead of the usual amount for this Special Condition."
+   }
+  ],
+  "text": null,
+  "ex": true,
+  "mega": true,
+  "rarity": "Promo",
+  "rarityCode": "RR",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "PLANETA Mamiya",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/017.webp",
+  "canonicalId": "pc-017",
+  "printIds": [
+   "pc-017"
+  ]
+ },
+ {
+  "id": "pc-018",
+  "set": "P-C",
+  "number": 18,
+  "name": "Heracross",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Grass",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Fire",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Megahorn",
+    "cost": "GCC",
+    "damage": "130",
+    "effect": "Flip a coin. If tails, this attack does nothing."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "C",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "osare",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/018.webp",
+  "canonicalId": "pc-018",
+  "printIds": [
+   "pc-018"
+  ]
+ },
+ {
+  "id": "pc-019",
+  "set": "P-C",
+  "number": 19,
+  "name": "Volcarona",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Stage 1",
+  "evolvesFrom": "Larvesta",
+  "hp": 120,
+  "retreat": 3,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Flare Shot",
+    "cost": "RRCC",
+    "damage": "180",
+    "effect": "Discard all Energy from this Pokémon."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "R",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "Yuya Oka",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/019.webp",
+  "canonicalId": "pc-019",
+  "printIds": [
+   "pc-019"
+  ]
+ },
+ {
+  "id": "pc-020",
+  "set": "P-C",
+  "number": 20,
+  "name": "Fennekin",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Fire",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Water",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Scratch",
+    "cost": "R",
+    "damage": "20",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "C",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "osare",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/020.webp",
+  "canonicalId": "c2-012",
+  "printIds": [
+   "pc-020",
+   "c2-012",
+   "c2-090",
+   "sp1-017"
+  ]
+ },
+ {
+  "id": "pc-021",
+  "set": "P-C",
+  "number": 21,
+  "name": "Bouffalant",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 100,
+  "retreat": 2,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Rising Lunge",
+    "cost": "CC",
+    "damage": "40",
+    "effect": "Flip a coin. If heads, this attack does 40 more damage."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "C",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "Naoki Saito",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/021.webp",
+  "canonicalId": "pc-021",
+  "printIds": [
+   "pc-021"
+  ]
+ },
+ {
+  "id": "pc-022",
+  "set": "P-C",
+  "number": 22,
+  "name": "Lechonk",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Colorless",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Follow the Scent",
+    "cost": "C",
+    "damage": null,
+    "effect": "Flip a coin. If heads, put a random card from your discard pile into your hand."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "C",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "osare",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/022.webp",
+  "canonicalId": "pc-022",
+  "printIds": [
+   "pc-022"
+  ]
+ },
+ {
+  "id": "pc-023",
+  "set": "P-C",
+  "number": 23,
+  "name": "Alder",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Trainer",
+  "subtype": "Supporter",
+  "stage": null,
+  "evolvesFrom": null,
+  "hp": null,
+  "retreat": null,
+  "weakness": null,
+  "ability": null,
+  "attacks": [],
+  "text": "During this turn, attacks used by your Bouffalant and Volcarona cost 2 less [ C ] Energy.",
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "U",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "Sanosuke Sakuma",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/023.webp",
+  "canonicalId": "pc-023",
+  "printIds": [
+   "pc-023"
+  ]
+ },
+ {
+  "id": "pc-024",
+  "set": "P-C",
+  "number": 24,
+  "name": "Togepi",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Psychic",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 60,
+  "retreat": 1,
+  "weakness": "Metal",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Fairy Wind",
+    "cost": "C",
+    "damage": "10",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "AR",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "Makura Tami",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/024.webp",
+  "canonicalId": "c2-039",
+  "printIds": [
+   "pc-024",
+   "c2-039"
+  ]
+ },
+ {
+  "id": "pc-025",
+  "set": "P-C",
+  "number": 25,
+  "name": "Mareep",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Basic",
+  "evolvesFrom": null,
+  "hp": 70,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Rear Kick",
+    "cost": "L",
+    "damage": "10",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "AR",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "SIE NANAHARA",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/025.webp",
+  "canonicalId": "b1-082",
+  "printIds": [
+   "pc-025",
+   "b1-082",
+   "b3b-094",
+   "b4b-088",
+   "b4b-295",
+   "pb-015"
+  ]
+ },
+ {
+  "id": "pc-026",
+  "set": "P-C",
+  "number": 26,
+  "name": "Flaaffy",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 1",
+  "evolvesFrom": "Mareep",
+  "hp": 90,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Electric Punch",
+    "cost": "LC",
+    "damage": "40",
+    "effect": null
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "AR",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "SIE NANAHARA",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/026.webp",
+  "canonicalId": "b1-083",
+  "printIds": [
+   "pc-026",
+   "b1-083",
+   "b3b-095",
+   "b4b-089",
+   "b4b-296"
+  ]
+ },
+ {
+  "id": "pc-027",
+  "set": "P-C",
+  "number": 27,
+  "name": "Ampharos",
+  "setName": "Promo-C",
+  "releaseDate": null,
+  "category": "Pokemon",
+  "subtype": "Lightning",
+  "stage": "Stage 2",
+  "evolvesFrom": "Flaaffy",
+  "hp": 140,
+  "retreat": 1,
+  "weakness": "Fighting",
+  "ability": null,
+  "attacks": [
+   {
+    "name": "Zapping Bullet",
+    "cost": "LLC",
+    "damage": "90",
+    "effect": "1 of your opponent's Benched Pokémon is chosen at random. This attack also does 20 damage to it."
+   }
+  ],
+  "text": null,
+  "ex": false,
+  "mega": false,
+  "rarity": "Promo",
+  "rarityCode": "AR",
+  "packs": [
+   "Promo-C"
+  ],
+  "packPoints": null,
+  "tradeCost": null,
+  "artist": "SIE NANAHARA",
+  "imageUrl": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pc/027.webp",
+  "canonicalId": "b1-084",
+  "printIds": [
+   "pc-027",
+   "b1-084",
+   "b3b-096"
+  ]
+ },
+ {
   "id": "sp1-001",
   "set": "SP1",
   "number": 1,
@@ -195883,7 +196472,8 @@
   "printIds": [
    "sp1-017",
    "c2-012",
-   "c2-090"
+   "c2-090",
+   "pc-020"
   ]
  },
  {
